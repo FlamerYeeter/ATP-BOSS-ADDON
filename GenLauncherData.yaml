@@ -1,0 +1,15 @@
+ModificationType: Addon
+Name: ATP Boss Addon
+Version: V1
+SimpleDownloadLink: https://www.dropbox.com/scl/fi/5sezvyeaxmll4ysil8kj8/AntiThesisPatch-BossAddon-ROTR.zip?rlkey=1kjnia9vvyr2l4w3v9fih3szs&st=uier5o0k&dl=1
+UIImageSourceLink: ''
+DiscordLink: ''
+ModDBLink: ''
+NewsLink: https://www.moddb.com/mods/rise-of-the-reds-anti-thesis-patch
+DependenceName: Anti Thesis Patch
+S3HostLink: gen.insave.ovh:9000
+S3BucketName: atp
+S3FolderName: boss-addon-atp
+S3HostPublicKey: ''
+S3HostSecretKey: ''
+NetworkInfo: ''
